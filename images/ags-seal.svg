@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" stroke="#B08D57" stroke-width="0.8" aria-hidden="true">
+  <!-- decorative seal in the spirit of an old jeweler's mark; not the actual AGS trademark -->
+  <circle cx="100" cy="100" r="92" stroke-width="1"/>
+  <circle cx="100" cy="100" r="84"/>
+  <circle cx="100" cy="100" r="62" stroke-width="0.6"/>
+  <circle cx="100" cy="100" r="36" stroke-width="0.6"/>
+  <g font-family="Cormorant Garamond, serif" fill="#B08D57" stroke="none" font-style="italic" font-weight="500">
+    <text x="100" y="58" text-anchor="middle" font-size="9" letter-spacing="3">REGISTERED</text>
+    <text x="100" y="155" text-anchor="middle" font-size="9" letter-spacing="3">JEWELER</text>
+    <text x="100" y="106" text-anchor="middle" font-size="22" letter-spacing="1">A.G.S.</text>
+    <text x="100" y="124" text-anchor="middle" font-size="6" letter-spacing="4">EST 1934</text>
+  </g>
+  <!-- four-point ornaments at compass points -->
+  <g fill="#B08D57" stroke="none">
+    <circle cx="100" cy="14" r="1.4"/>
+    <circle cx="100" cy="186" r="1.4"/>
+    <circle cx="14" cy="100" r="1.4"/>
+    <circle cx="186" cy="100" r="1.4"/>
+  </g>
+  <!-- inner star ornament -->
+  <g stroke="#B08D57" stroke-width="0.6">
+    <line x1="100" y1="74" x2="100" y2="126"/>
+    <line x1="74" y1="100" x2="126" y2="100"/>
+    <line x1="82" y1="82" x2="118" y2="118"/>
+    <line x1="118" y1="82" x2="82" y2="118"/>
+  </g>
+  <circle cx="100" cy="100" r="3" fill="#B08D57" stroke="none"/>
+</svg>

@@ -1,0 +1,95 @@
+/* =========================================================================
+   BECHTEL JEWELERS — DESIGN TOKENS
+   Heritage / editorial / quietly luxurious.
+   ========================================================================= */
+
+:root {
+  /* ---------- Colour ----------------------------------------------------- */
+  --ivory:      #F5F0E6;          /* warm paper, primary surface           */
+  --ivory-deep: #EDE5D4;          /* secondary surface                     */
+  --paper:      #E2D6BD;          /* tertiary surface, dividers            */
+
+  --emerald:        #0E3D2C;      /* primary brand                         */
+  --emerald-deep:   #082019;      /* near-black on emerald                 */
+  --emerald-glow:   #1F6A4D;      /* hover / accent                        */
+
+  --gold:        #B08D57;         /* brushed, never shiny                  */
+  --gold-deep:   #8B6E40;
+  --gold-soft:   #D4B98C;
+
+  --ink:        #1C1A16;          /* warmer-than-black body text           */
+  --ink-soft:   #4A453E;
+  --ink-faint:  #847C70;
+
+  --white:      #FFFFFF;
+
+  /* ---------- Type ------------------------------------------------------- */
+  --font-display: "Cormorant Garamond", "Hoefler Text", Garamond, "Times New Roman", serif;
+  --font-body:    "Newsreader", "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-meta:    "Newsreader", Georgia, serif;            /* small caps, labels */
+
+  /* Modular scale, base 18px, ratio 1.333 (perfect fourth) */
+  --fs-xs:   0.75rem;    /*  12 */
+  --fs-sm:   0.875rem;   /*  14 */
+  --fs-base: 1.0625rem;  /*  17 */
+  --fs-md:   1.25rem;    /*  20 */
+  --fs-lg:   1.6875rem;  /*  27 */
+  --fs-xl:   2.25rem;    /*  36 */
+  --fs-2xl:  3.0rem;     /*  48 */
+  --fs-3xl:  4.5rem;     /*  72 */
+  --fs-4xl:  7.5rem;     /* 120 */
+  --fs-5xl:  12rem;      /* 192 — for the "1930" hero numeral */
+
+  --lh-tight: 1.05;
+  --lh-snug:  1.2;
+  --lh-base:  1.55;
+  --lh-loose: 1.7;
+
+  --tracking-display: -0.02em;
+  --tracking-meta:    0.18em;     /* small-caps labels                     */
+  --tracking-eyebrow: 0.32em;
+
+  /* ---------- Spacing (8pt grid) ----------------------------------------- */
+  --s-1:   0.25rem;
+  --s-2:   0.5rem;
+  --s-3:   0.75rem;
+  --s-4:   1rem;
+  --s-6:   1.5rem;
+  --s-8:   2rem;
+  --s-12:  3rem;
+  --s-16:  4rem;
+  --s-20:  5rem;
+  --s-24:  6rem;
+  --s-32:  8rem;
+  --s-40:  10rem;
+  --s-56:  14rem;
+
+  /* ---------- Layout ----------------------------------------------------- */
+  --measure:     38rem;            /* prose readable width                 */
+  --container:   84rem;            /* max page width                       */
+  --gutter:      clamp(1.25rem, 4vw, 3rem);
+  --col:         calc((100% - (11 * var(--gutter))) / 12);
+
+  /* ---------- Lines / borders -------------------------------------------- */
+  --rule-thin:   1px solid var(--gold);
+  --rule-faint:  1px solid color-mix(in oklab, var(--gold) 30%, transparent);
+  --rule-emerald:1px solid color-mix(in oklab, var(--emerald) 25%, transparent);
+
+  /* ---------- Motion ----------------------------------------------------- */
+  --ease-out:   cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out:cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast:   220ms;
+  --dur-base:   480ms;
+  --dur-slow:   1200ms;
+
+  /* ---------- Shadows / depth (used sparingly) --------------------------- */
+  --shadow-soft:  0 1px 2px rgba(28, 26, 22, 0.04),
+                  0 8px 24px rgba(28, 26, 22, 0.06);
+  --shadow-deep:  0 2px 6px rgba(28, 26, 22, 0.08),
+                  0 24px 60px rgba(28, 26, 22, 0.16);
+}
+
+@media (prefers-color-scheme: dark) {
+  /* Heritage shop owners view on phones in daylight — keep light theme. */
+  /* No dark theme by design; brand is paper-and-ink.                    */
+}
